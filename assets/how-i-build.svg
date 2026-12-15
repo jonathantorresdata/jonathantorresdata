@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="How I build: ingest, bronze, silver, gold, serve">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="How I work: question, explore, clean and check, analyse, communicate">
 <defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#e2d9ca" stroke-width="1"/></pattern>
 <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#f4efe6" stop-opacity="1"/><stop offset=".5" stop-color="#f4efe6" stop-opacity=".35"/><stop offset="1" stop-color="#f4efe6" stop-opacity="1"/></linearGradient>
 <style>.p{animation:p 5s ease-in-out infinite}@keyframes p{0%,100%{opacity:.25}50%{opacity:.9}}</style></defs>
 <rect x=".5" y=".5" width="1279" height="319" rx="26" fill="#f4efe6" stroke="#e2d9ca"/>
 <rect x="1" y="1" width="1278" height="318" rx="26" fill="url(#g)" opacity=".7"/><rect x="1" y="1" width="1278" height="318" rx="26" fill="url(#fade)"/>
-<text x="56" y="50" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="18" letter-spacing="1.2" fill="#8a6a45">■  HOW I BUILD · THE SAME PATH IN EVERY PROJECT</text>
+<text x="56" y="50" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="18" letter-spacing="1.2" fill="#8a6a45">■  HOW I WORK · THE SAME PATH IN EVERY ANALYSIS</text>
 <path id="line" d="M110 128 H1170" stroke="#d3c7b4" stroke-width="2" fill="none"/>
 <path d="M110 128 H1170" stroke="#161513" stroke-width="2" fill="none" stroke-dasharray="1060" stroke-dashoffset="1060"><animate attributeName="stroke-dashoffset" values="1060;0;0;1060" keyTimes="0;.45;.9;1" dur="8s" repeatCount="indefinite"/></path>
 <circle r="5" fill="#8a6a45" opacity="0"><animateMotion dur="6s" begin="0.0s" repeatCount="indefinite" path="M110 128 H1170" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></circle>
@@ -14,32 +14,32 @@
 <circle class="p" cx="110.0" cy="128" r="30" fill="#a7784a" style="animation-delay:0.0s"/>
 <circle cx="110.0" cy="128" r="22" fill="#fbf8f2" stroke="#a7784a" stroke-width="2"/>
 <text x="110.0" y="134" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="18" font-weight="600" fill="#161513">01</text>
-<text x="110.0" y="192" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="20" font-weight="600" letter-spacing="1.5" fill="#161513">INGEST</text>
-<text x="110.0" y="221" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#3b3833">Python · REST APIs</text>
-<text x="110.0" y="246" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#7a7266">streams · files</text>
+<text x="110.0" y="192" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="20" font-weight="600" letter-spacing="1.5" fill="#161513">QUESTION</text>
+<text x="110.0" y="221" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#3b3833">decision · metric</text>
+<text x="110.0" y="246" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#7a7266">what one row means</text>
 <circle class="p" cx="375.0" cy="128" r="30" fill="#a7784a" style="animation-delay:0.9s"/>
 <circle cx="375.0" cy="128" r="22" fill="#fbf8f2" stroke="#a7784a" stroke-width="2"/>
 <text x="375.0" y="134" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="18" font-weight="600" fill="#161513">02</text>
-<text x="375.0" y="192" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="20" font-weight="600" letter-spacing="1.5" fill="#161513">BRONZE</text>
-<text x="375.0" y="221" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#3b3833">Data Lake</text>
-<text x="375.0" y="246" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#7a7266">exact raw copy</text>
+<text x="375.0" y="192" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="20" font-weight="600" letter-spacing="1.5" fill="#161513">EXPLORE</text>
+<text x="375.0" y="221" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#3b3833">SQL · DuckDB</text>
+<text x="375.0" y="246" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#7a7266">keys · grain · gaps</text>
 <circle class="p" cx="640.0" cy="128" r="30" fill="#8f8a80" style="animation-delay:1.8s"/>
 <circle cx="640.0" cy="128" r="22" fill="#fbf8f2" stroke="#8f8a80" stroke-width="2"/>
 <text x="640.0" y="134" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="18" font-weight="600" fill="#161513">03</text>
-<text x="640.0" y="192" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="20" font-weight="600" letter-spacing="1.5" fill="#161513">SILVER</text>
-<text x="640.0" y="221" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#3b3833">dbt · SQL</text>
-<text x="640.0" y="246" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#7a7266">cleaned · tested</text>
+<text x="640.0" y="192" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="20" font-weight="600" letter-spacing="1.5" fill="#161513">CLEAN &amp; CHECK</text>
+<text x="640.0" y="221" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#3b3833">SQL · data tests</text>
+<text x="640.0" y="246" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#7a7266">flagged, never hidden</text>
 <circle class="p" cx="905.0" cy="128" r="30" fill="#b8943f" style="animation-delay:2.7s"/>
 <circle cx="905.0" cy="128" r="22" fill="#fbf8f2" stroke="#b8943f" stroke-width="2"/>
 <text x="905.0" y="134" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="18" font-weight="600" fill="#161513">04</text>
-<text x="905.0" y="192" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="20" font-weight="600" letter-spacing="1.5" fill="#161513">GOLD</text>
-<text x="905.0" y="221" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#3b3833">star schema</text>
-<text x="905.0" y="246" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#7a7266">Databricks · Delta</text>
+<text x="905.0" y="192" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="20" font-weight="600" letter-spacing="1.5" fill="#161513">ANALYSE</text>
+<text x="905.0" y="221" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#3b3833">windows · cohorts</text>
+<text x="905.0" y="246" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#7a7266">RFM · Pareto</text>
 <circle class="p" cx="1170.0" cy="128" r="30" fill="#3d6b4f" style="animation-delay:3.6s"/>
 <circle cx="1170.0" cy="128" r="22" fill="#fbf8f2" stroke="#3d6b4f" stroke-width="2"/>
 <text x="1170.0" y="134" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="18" font-weight="600" fill="#161513">05</text>
-<text x="1170.0" y="192" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="20" font-weight="600" letter-spacing="1.5" fill="#161513">SERVE</text>
-<text x="1170.0" y="221" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#3b3833">Power BI</text>
-<text x="1170.0" y="246" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#7a7266">live pages</text>
-<text x="640.0" y="284" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#7a7266">orchestrated with Data Factory · Airflow · GitHub Actions   |   infrastructure as code with Terraform   |   tests block bad data</text>
+<text x="1170.0" y="192" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="20" font-weight="600" letter-spacing="1.5" fill="#161513">COMMUNICATE</text>
+<text x="1170.0" y="221" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#3b3833">Power BI · charts</text>
+<text x="1170.0" y="246" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#7a7266">recommendation</text>
+<text x="640.0" y="284" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SF Mono',Menlo,monospace" font-size="17" fill="#7a7266">totals checked before and after every join   |   every metric defined in writing   |   tests stop wrong numbers</text>
 </svg>
